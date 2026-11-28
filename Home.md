@@ -248,7 +248,7 @@ Figure 2. Connecting the camera module to the RPi.
 * Mount the enclosure only in the approved position and orientation. Connect Ethernet and PoE.
 * At first boot, confirm the network link, fan operation and safe operating temperature.
 
-# **2. Configure the RPi microSD Card from Scratch** {#2.-configure-the-rpi-microsd-card-from-scratch}
+# **2. Configure the RPi microSD Card from Scratch**
 
 This section explains how to install RPi OS on a microSD card.
 
@@ -414,7 +414,7 @@ The directory and manapi.env must belong to the operational user and deny group/
 
 These commands use the standard layout. If MANAPI_DIR_LOCAL differs, create the corresponding directories there and verify write access as the operational user. Validate configuration after installing the dependencies in [section 9](#bookmark=id.r2ubol9e7hkn).
 
-# **6. Software Installation and Configuration** {#6.-software-installation-and-configuration}
+# **6. Software Installation and Configuration**
 
 This section describes how to install and configure the software required to operate MANApi.
 
